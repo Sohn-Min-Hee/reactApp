@@ -24,11 +24,20 @@
       font-size: 24px;
     }
   }
-  .blogBody{
+  .list{
+    background: #fff;
+    box-shadow: 0 0 20px #ccc;
+    padding: 20px;
+    margin-bottom: 20px;
+    margin-top: 20px;
     h4{
       font-size: 20px;
       font-weight: bold;
 
     }
+  }
+  .modal{
+    background: rgb(97, 218, 165);
+    padding: 30px;
   }
 }

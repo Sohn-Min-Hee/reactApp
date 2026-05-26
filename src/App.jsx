@@ -50,6 +50,7 @@ function App() {
     <button onClick={()=>setMessage('어서오세요')}>입장</button>
     <button onClick={()=>setMessage('안녕히가세요')}>퇴장</button>
     <h2>{message}</h2>
+    <p>dfafdasf</p>
   </div>
   
   )                            
